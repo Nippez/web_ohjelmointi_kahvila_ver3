@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tilaa.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="container">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+                <li><a href="tilaa.html">Tilaa</a></li>
+                <li><a href="galleria.html">Galleria</a></li>
+                <li><a href="tuotteet.html">Tuotteet</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="tilaa">
+            <h2>Valitse tilauksesi</h2>
+            <form onsubmit="alert('Tilauksesi lähetetään vuoden päästä'); return false;">
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="name">Nimi:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="food">Valitse ruokasi:</label><br>
+                <select id="food" name="food" required>
+                    <option value="">--Valitse--</option>
+                    <option value="Kivi">Kivi</option>
+                    <option value="Salaatti">Salaatti</option>
+                    <option value="40l Multaa">40l Multaa</option>
+                    <option value="Suklaakakku">Suklaakakku</option>
+                </select><br><br>
+
+                <label for="instructions">Erityistietoa?:</label><br>
+                <textarea id="instructions" name="instructions" rows="4" cols="50" placeholder="Erityistietoa"></textarea><br><br>
+
+                <button type="submit">Tilaa</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="container">
+        &copy; 2025.
+    </footer>
+</body>
+</html>
